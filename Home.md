@@ -5,3 +5,4 @@ If you are looking for language documentation, this is not the place to find tha
 
 ## Index
 * [Special Values and Registers](Special-Values-and-Registers)
+* [Implementation 'Gotchas'](Implementation-'Gotchas')
